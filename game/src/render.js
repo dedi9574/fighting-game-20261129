@@ -1,7 +1,7 @@
 // All canvas drawing: the Ember Shrine stage at dusk, the two fighters drawn
 // from vector shapes (no sprites, no images), the HUD, and every screen.
 // The renderer never changes the world; it only reads state.
-import { BODY, FIELD, METER_MAX, PALETTE } from './config.js';
+import { BODY, DISPLAY_FONT, FIELD, METER_MAX, PALETTE } from './config.js';
 import { FIGHTERS } from './fighters.js';
 import { PHASE_FIGHT, PHASE_INTRO, PHASE_MATCH_END, PHASE_ROUND_END } from './world.js';
 
